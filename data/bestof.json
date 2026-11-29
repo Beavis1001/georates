@@ -1,6 +1,6 @@
 {
   "hinweis": "Erzeugt von tools/fetch-bestof.js - nicht von Hand aendern.",
-  "stand": "2026-11-28",
+  "stand": "2026-11-29",
   "suchenGesamt": 335,
   "eintraege": [
     {
@@ -59,17 +59,6 @@
       "resultId": "tNgSTacaG2Qg"
     },
     {
-      "hotel": "Pestana Collection Plaza Mayor",
-      "hotelLand": "ES",
-      "land": "IN",
-      "baseline": "FR",
-      "pct": 10.9,
-      "euro": 96.29,
-      "basisEuro": 885.6,
-      "datum": "2026-10-14",
-      "resultId": "BRIIwsljaMxJ"
-    },
-    {
       "hotel": "Mooshaus Winterresort",
       "hotelLand": "AT",
       "land": "IN",
@@ -90,6 +79,17 @@
       "basisEuro": 1187.78,
       "datum": "2026-11-05",
       "resultId": "r70vBuGXDitQ"
+    },
+    {
+      "hotel": "Royal Princess Hotel",
+      "hotelLand": "HR",
+      "land": "US",
+      "baseline": "DE",
+      "pct": 8.9,
+      "euro": 170.37,
+      "basisEuro": 1920,
+      "datum": "2026-11-05",
+      "resultId": "ct_oP72iEwhg"
     }
   ]
 }
