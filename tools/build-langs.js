@@ -40,7 +40,7 @@ const SPRACHEN = ['de', 'en', 'es', 'fr', 'it', 'nl'];
 
 // Seiten, die es in allen Sprachen gibt. Die SEO-Ratgeber gehoeren hierher,
 // seit die Texte in en/es/fr/it/nl wirklich uebersetzt sind (nicht nur kopiertes Deutsch).
-const GUIDE_DE = ['booking-laenderpreise.html', 'hotel-vpn-guenstiger-buchen.html', 'booking-aus-japan-buchen.html', 'booking-indien.html', 'booking-usa.html', 'booking-laender-ranking.html', 'booking-tuerkei.html', 'booking-aegypten.html', 'hotel-vpn-eu-geoblocking.html', 'booking-kolumbien.html', 'booking-genius-rabatt.html', 'booking-mobile-rate.html', 'booking-bezahlt-rabatt.html', 'booking-steuern-gebuehren.html', 'booking-landeswaehrung-bezahlen.html'];
+const GUIDE_DE = ['booking-laenderpreise.html', 'hotel-vpn-guenstiger-buchen.html', 'booking-aus-japan-buchen.html', 'booking-indien.html', 'booking-usa.html', 'booking-laender-ranking.html', 'booking-tuerkei.html', 'booking-aegypten.html', 'hotel-vpn-eu-geoblocking.html', 'booking-kolumbien.html', 'booking-genius-rabatt.html', 'booking-mobile-rate.html', 'booking-bezahlt-rabatt.html', 'booking-steuern-gebuehren.html', 'booking-landeswaehrung-bezahlen.html', 'kreditkarte-ohne-auslandseinsatzentgelt.html', 'revolut-oder-wise-hotel.html', 'bestes-vpn-hotel-buchen.html'];
 const SEITEN = ['index.html', 'budget.html', 'gruppenkosten.html', 'packliste.html', 'ratgeber.html'].concat(GUIDE_DE);
 
 // Seiten, die es nur auf Deutsch als Adresse gibt (Rechtstexte).
@@ -70,7 +70,10 @@ const META = {
   'booking-mobile-rate.html':         { desc: 'mo_meta_desc', ogTitle: 'mo_h1', ogDesc: 'mo_meta_desc' },
   'booking-bezahlt-rabatt.html':      { desc: 'bz_meta_desc', ogTitle: 'bz_h1', ogDesc: 'bz_meta_desc' },
   'booking-steuern-gebuehren.html':   { desc: 'sg_meta_desc', ogTitle: 'sg_h1', ogDesc: 'sg_meta_desc' },
-  'booking-landeswaehrung-bezahlen.html': { desc: 'lw_meta_desc', ogTitle: 'lw_h1', ogDesc: 'lw_meta_desc' }
+  'booking-landeswaehrung-bezahlen.html': { desc: 'lw_meta_desc', ogTitle: 'lw_h1', ogDesc: 'lw_meta_desc' },
+  'kreditkarte-ohne-auslandseinsatzentgelt.html': { desc: 'kk_meta_desc', ogTitle: 'kk_h1', ogDesc: 'kk_meta_desc' },
+  'revolut-oder-wise-hotel.html': { desc: 'rw_meta_desc', ogTitle: 'rw_h1', ogDesc: 'rw_meta_desc' },
+  'bestes-vpn-hotel-buchen.html': { desc: 'bv_meta_desc', ogTitle: 'bv_h1', ogDesc: 'bv_meta_desc' }
 };
 
 // FAQ je Seite, in der Reihenfolge auf der Seite. Article-Headline und -Beschreibung
@@ -95,7 +98,13 @@ const ARTICLE = {
   // Die sichtbare Standzeile bleibt der 23.11.2026 aus dem Entwurf.
   'booking-bezahlt-rabatt.html': { h1: 'bz_h1', desc: 'bz_meta_desc', dated: true, date: '2026-11-22' },
   'booking-steuern-gebuehren.html': { h1: 'sg_h1', desc: 'sg_meta_desc', dated: true, date: '2026-11-22' },
-  'booking-landeswaehrung-bezahlen.html': { h1: 'lw_h1', desc: 'lw_meta_desc', dated: true, date: '2026-11-22' }
+  'booking-landeswaehrung-bezahlen.html': { h1: 'lw_h1', desc: 'lw_meta_desc', dated: true, date: '2026-11-22' },
+  // Datenfenster dieser drei Seiten endet am 29.11.2026. Die sichtbare Standzeile
+  // nennt zusaetzlich die Anbieterangaben vom 30.11.2026. Die 113 sind die Treffer
+  // ab 1 % in diesem Fenster; "113 Laender" bei ExpressVPN ist die Serverliste, nicht die Zaehlung.
+  'kreditkarte-ohne-auslandseinsatzentgelt.html': { h1: 'kk_h1', desc: 'kk_meta_desc', dated: true, date: '2026-11-29' },
+  'revolut-oder-wise-hotel.html': { h1: 'rw_h1', desc: 'rw_meta_desc', dated: true, date: '2026-11-29' },
+  'bestes-vpn-hotel-buchen.html': { h1: 'bv_h1', desc: 'bv_meta_desc', dated: true, date: '2026-11-29' }
 };
 
 const FAQ_PAARE = {
@@ -133,7 +142,13 @@ const FAQ_PAARE = {
   'booking-steuern-gebuehren.html': [['sg_faq1_q', 'sg_faq1_a'], ['sg_faq2_q', 'sg_faq2_a'],
     ['sg_faq3_q', 'sg_faq3_a'], ['sg_faq4_q', 'sg_faq4_a']],
   'booking-landeswaehrung-bezahlen.html': [['lw_faq1_q', 'lw_faq1_a'], ['lw_faq2_q', 'lw_faq2_a'],
-    ['lw_faq3_q', 'lw_faq3_a'], ['lw_faq4_q', 'lw_faq4_a']]
+    ['lw_faq3_q', 'lw_faq3_a'], ['lw_faq4_q', 'lw_faq4_a']],
+  'kreditkarte-ohne-auslandseinsatzentgelt.html': [['kk_faq1_q', 'kk_faq1_a'], ['kk_faq2_q', 'kk_faq2_a'],
+    ['kk_faq3_q', 'kk_faq3_a'], ['kk_faq4_q', 'kk_faq4_a'], ['kk_faq5_q', 'kk_faq5_a']],
+  'revolut-oder-wise-hotel.html': [['rw_faq1_q', 'rw_faq1_a'], ['rw_faq2_q', 'rw_faq2_a'],
+    ['rw_faq3_q', 'rw_faq3_a'], ['rw_faq4_q', 'rw_faq4_a'], ['rw_faq5_q', 'rw_faq5_a']],
+  'bestes-vpn-hotel-buchen.html': [['bv_faq1_q', 'bv_faq1_a'], ['bv_faq2_q', 'bv_faq2_a'],
+    ['bv_faq3_q', 'bv_faq3_a'], ['bv_faq4_q', 'bv_faq4_a'], ['bv_faq5_q', 'bv_faq5_a']]
 };
 
 /* ---------------------------------------------------------------- Woerterbuecher */
