@@ -1,5 +1,5 @@
 /* GeoRates Service Worker – App-Shell-Cache für Offline-Nutzung & Installierbarkeit */
-const CACHE = 'georates-v31';
+const CACHE = 'georates-v32';
 const ASSETS = [
   '/', '/index.html', '/budget.html', '/gruppenkosten.html', '/packliste.html', '/ratgeber.html',
   '/booking-laenderpreise.html', '/hotel-vpn-guenstiger-buchen.html', '/booking-aus-japan-buchen.html',
@@ -8,6 +8,7 @@ const ASSETS = [
   '/booking-kolumbien.html', '/booking-genius-rabatt.html', '/booking-mobile-rate.html',
   '/booking-bezahlt-rabatt.html', '/booking-steuern-gebuehren.html', '/booking-landeswaehrung-bezahlen.html',
   '/kreditkarte-ohne-auslandseinsatzentgelt.html', '/revolut-oder-wise-hotel.html', '/bestes-vpn-hotel-buchen.html',
+  '/booking-vpn-legal.html', '/booking-nicht-erstattbar.html', '/hotel-direkt-oder-booking.html',
   '/tokens.css', '/app.css', '/legal.css', '/i18n.js', '/app.js', '/pwa.js',
   '/budget.js', '/packliste.js', '/gruppenkosten.js',
   '/i18n/en.json', '/i18n/es.json', '/i18n/fr.json', '/i18n/it.json', '/i18n/nl.json',
