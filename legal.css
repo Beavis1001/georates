@@ -30,10 +30,48 @@ table { width: 100%; border-collapse: collapse; margin: 0 0 4px; font-size: 14.5
 .table-scroll { overflow-x: auto; max-width: 100%; margin: 0 0 4px; }
 .table-scroll table { width: max-content; min-width: 100%; margin-bottom: 0; }
 .table-scroll th, .table-scroll td { white-space: nowrap; }
+/* Vergleichstabellen mit Satzzellen (10.12.2026, PriceMice): die normale
+   .table-scroll-Regel setzt nowrap, damit Zahlen-Tabellen nicht umbrechen.
+   Hier sollen die Zellen umbrechen, sonst wird die Seite bei 390 px breiter
+   als der Bildschirm. */
+.compare-wrap { overflow-x: auto; max-width: 100%; }
+.compare-wrap table.compare { width: 100%; min-width: 0; table-layout: fixed; margin-bottom: 0; }
+.compare-wrap th, .compare-wrap td { white-space: normal; overflow-wrap: break-word; vertical-align: top; }
+/* Unter 760 px (Hamburger-Umbruch der Seite) werden die vier Spalten zu
+   Bloecken. Sonst bricht "Christopher" mitten im Wort, und die Seite waere
+   bei 390 px nur mit Quer-Scroll lesbar. Die Produktnamen sind Marken. */
+@media (max-width: 760px) {
+  .compare-wrap { overflow: visible; }
+  .compare-wrap table.compare { table-layout: auto; }
+  .compare-wrap table.compare thead { display: none; }
+  .compare-wrap table.compare,
+  .compare-wrap table.compare tbody,
+  .compare-wrap table.compare tr,
+  .compare-wrap table.compare th,
+  .compare-wrap table.compare td { display: block; width: auto; }
+  .compare-wrap table.compare tr {
+    margin: 0 0 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+  .compare-wrap table.compare th,
+  .compare-wrap table.compare td { border-bottom: none; padding: 2px 0; }
+  .compare-wrap table.compare th[scope="row"] { padding-top: 0; }
+  .compare-wrap table.compare td::before {
+    display: block;
+    font-weight: 700;
+    color: var(--navy-dark);
+    font-size: 12.5px;
+  }
+  .compare-wrap table.compare td:nth-child(2)::before { content: "PriceMice"; }
+  .compare-wrap table.compare td:nth-child(3)::before { content: "Arbitrica"; }
+  .compare-wrap table.compare td:nth-child(4)::before { content: "GeoRates"; }
+}
 th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); }
 th { color: var(--navy-dark); font-weight: 700; }
 caption { caption-side: bottom; text-align: left; color: var(--muted); font-size: 13px; padding: 8px 0 18px; }
 p.cta { margin-top: 32px; }
+p.sources { color: var(--muted); font-size: 13.5px; }
 .box {
   background: #fff; border: 1px solid var(--border); border-radius: 10px;
   padding: 16px 20px; margin-bottom: 28px; font-size: 14px; color: var(--muted);
