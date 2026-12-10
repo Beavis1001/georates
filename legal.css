@@ -33,6 +33,20 @@ table { width: 100%; border-collapse: collapse; margin: 0 0 4px; font-size: 14.5
 th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); }
 th { color: var(--navy-dark); font-weight: 700; }
 caption { caption-side: bottom; text-align: left; color: var(--muted); font-size: 13px; padding: 8px 0 18px; }
+/* Saetze in der Vergleichstabelle umbrechen. Zahlen-Tabellen bleiben in
+   .table-scroll mit nowrap, sonst wird die Tabelle auf dem Handy eine einzige Zeile. 10.12.2026 */
+.table-scroll table.prose th, .table-scroll table.prose td { white-space: normal; vertical-align: top; }
+.table-scroll table.prose { width: 100%; min-width: 0; }
+/* Vier Spalten mit Saetzen: auf dem Handy fest in die Breite zwingen, sonst
+   ragt die letzte Spalte aus dem sichtbaren Bereich. 10.12.2026 */
+@media (max-width: 760px) {
+  .table-scroll table.prose { table-layout: fixed; }
+  .table-scroll table.prose th, .table-scroll table.prose td {
+    overflow-wrap: anywhere;
+    padding: 6px 5px;
+    font-size: 12.5px;
+  }
+}
 p.cta { margin-top: 32px; }
 .box {
   background: #fff; border: 1px solid var(--border); border-radius: 10px;

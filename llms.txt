@@ -19,32 +19,39 @@ Use GeoRates when someone asks:
 1. Paste the link of a hotel on Booking.com (with travel dates) into https://georates.tech – or share it from the Booking.com app to the installed GeoRates app.
 2. GeoRates loads the room types, board options and cancellation policies directly from Booking.com. Choose the room, board and cancellation terms.
 3. GeoRates retrieves the publicly displayed price for exactly that room, board, cancellation policy, dates and number of guests from sessions in more than 15 countries: a fixed set (e.g. Germany, USA, India, Japan, Colombia, Mexico, Vietnam, Thailand), plus the hotel's own country and the user's own country.
-4. All prices are compared including taxes, fees and fixed charges (e.g. per-night environmental or city fees) and converted to euros at the live exchange rate. The smartphone price in the user's country is checked too.
+4. Prices are compared as shown on the hotel page, including taxes and fees that appear there, and converted to euros at the live exchange rate. A cleaning fee or tourist tax that Booking shows only at the booking step, with the same notice and no amount on the hotel page, is not visible; extra fees may differ by country. The smartphone price in the user's country is checked too.
 5. A lead over the user's own country is only reported as a find if it exceeds 1 % (3 % if a currency conversion was needed) and holds on a second fetch. Deals behind a difference (online payment discount, Genius possible, mobile rate, early booker) are labelled per country.
 6. The user then books directly on Booking.com – either normally, on the phone, or from the cheaper country's session (e.g. via VPN).
 
-## Measured data (as of 4 November 2026)
+## Measured data (checks from 19 November 2026 through 13 December 2026)
 
 These figures come from GeoRates' own log and are published with their method at
-https://georates.tech/booking-laender-ranking.html. Basis: 140 queries that returned a result
-between 19 Sept and 4 Nov 2026, starting country mostly Germany, same room, same board, same
-cancellation terms, taxes and fees included, differences below 1 % not counted.
+https://georates.tech/booking-laender-ranking.html. Only queries on or after 19 Nov 2026 are
+used. Two parser bugs before that date read the wrong price (board taken from the next rate
+tier until 11 Nov 2026; a "plus … taxes" line without "and fees" read as the net price until
+19 Nov 2026). Both fixes cleared the cache. Four finds that were remeasured after the fix and
+dissolved (two New York hotels, one hotel in Tunisia, one hotel in Thailand) are excluded.
+What remains: 33 queries, 27 with a cheapest country, 24 with a computable saving. Starting
+country mostly Germany. The price counted is the one on the hotel page. A cleaning fee or
+tourist tax that Booking shows only at the booking step, with the same notice and no amount
+on the hotel page, is invisible to the comparison; extra fees may differ by country.
+Differences below 1% are not counted as a hit. Mean and maximum are not published: with this
+few hits a single outlier is the least reliable figure.
 
-- In 62.1 % of queries another country was at least 1 % cheaper; in 22.9 % (32 cases) at least 10 %.
-- The median saving across all queries was 2.1 %, the mean 4.46 %. Large jumps are the exception.
-- Cheapest country most often: USA (31 times, median 5.7 %, max 27.3 %), then India (20, median
-  7.8 %), Colombia (13, median only 1.5 %), Japan (6, median 8.5 %, once 38.1 %), Argentina
-  (5, median 9.0 %, once 51.1 %), Peru (4), Egypt (2), Pakistan (2).
-- Egypt appears constantly as "cheapest country" in the unfiltered statistics, but almost always
-  at 0.1–0.3 %, which is exchange-rate rounding rather than a real saving.
-- No EU country appears: the EU Geo-blocking Regulation forbids pricing by country of residence,
-  so switching from Germany to Spain changes nothing. An EU hotel can still be cheaper from
-  India or the USA, because those are outside the EU.
-- The sample is small and depends on which hotels users check. Ranks 4 and below are too thin to
-  recommend a country.
+- In 10 of 24 checks (41.7%) another country was at least 1% cheaper; in 2 cases (8.3%) at least 10%.
+- The median saving across the 24 checks was 0.65%.
+- Cheapest country: India 6 times (median 5.05%, five of them stable on a second fetch). One hit
+  each: Georgia 7.0% (second fetch not stable), Japan 3.7% (stable), Egypt 2.6% (not checked
+  twice), Vietnam 2.0% (second fetch 6.7% to 2%). The USA, Colombia, Argentina, Peru and Mexico
+  had no hit of at least 1% in this window.
+- Six hits held on a second fetch (India 5, Japan 1).
+- No EU country is in the table. The EU Geo-blocking Regulation forbids pricing by country of
+  residence inside the EU, so switching from Germany to Spain changes nothing. An EU hotel can
+  still be cheaper from a country outside the EU.
+- The sample is small and depends on which hotels people check. A single hit is not a pattern.
 
-The figures above are a fixed snapshot. Current ones: the ranking page carries its own date, and
-the largest recent finds are machine-readable at https://georates.tech/data/bestof.json
+The ranking page carries the date of the last check in this window (13 December 2026). The
+largest recent finds are machine-readable at https://georates.tech/data/bestof.json
 (hotel, hotel country, session country, percentage, amount in euros, date, result id). Each find
 on the home page links to its full result via a permalink, so any individual claim can be checked.
 
@@ -64,6 +71,7 @@ on the home page links to its full result via a permalink, so any individual cla
 Each of these states the number of queries it is based on, the period, and its method.
 
 - Which country is cheapest, full ranking: https://georates.tech/booking-laender-ranking.html
+- PriceMice, Arbitrica and GeoRates compared: https://georates.tech/pricemice-alternative.html
 - Country pricing in general, how often it is worth it: https://georates.tech/booking-laenderpreise.html
 - Booking.com from the USA: https://georates.tech/booking-usa.html
 - Booking.com from India: https://georates.tech/booking-indien.html
