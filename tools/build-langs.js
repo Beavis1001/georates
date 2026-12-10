@@ -40,7 +40,7 @@ const SPRACHEN = ['de', 'en', 'es', 'fr', 'it', 'nl'];
 
 // Seiten, die es in allen Sprachen gibt. Die SEO-Ratgeber gehoeren hierher,
 // seit die Texte in en/es/fr/it/nl wirklich uebersetzt sind (nicht nur kopiertes Deutsch).
-const GUIDE_DE = ['booking-laenderpreise.html', 'hotel-vpn-guenstiger-buchen.html', 'booking-aus-japan-buchen.html', 'booking-indien.html', 'booking-usa.html', 'booking-laender-ranking.html', 'booking-tuerkei.html', 'booking-aegypten.html', 'hotel-vpn-eu-geoblocking.html', 'booking-kolumbien.html', 'booking-genius-rabatt.html', 'booking-mobile-rate.html', 'booking-bezahlt-rabatt.html', 'booking-steuern-gebuehren.html', 'booking-landeswaehrung-bezahlen.html', 'kreditkarte-ohne-auslandseinsatzentgelt.html', 'revolut-oder-wise-hotel.html', 'bestes-vpn-hotel-buchen.html', 'booking-vpn-legal.html', 'booking-nicht-erstattbar.html', 'hotel-direkt-oder-booking.html'];
+const GUIDE_DE = ['booking-laenderpreise.html', 'hotel-vpn-guenstiger-buchen.html', 'booking-aus-japan-buchen.html', 'booking-indien.html', 'booking-usa.html', 'booking-laender-ranking.html', 'booking-tuerkei.html', 'booking-aegypten.html', 'hotel-vpn-eu-geoblocking.html', 'booking-kolumbien.html', 'booking-genius-rabatt.html', 'booking-mobile-rate.html', 'booking-bezahlt-rabatt.html', 'booking-steuern-gebuehren.html', 'booking-landeswaehrung-bezahlen.html', 'kreditkarte-ohne-auslandseinsatzentgelt.html', 'revolut-oder-wise-hotel.html', 'bestes-vpn-hotel-buchen.html', 'booking-vpn-legal.html', 'booking-nicht-erstattbar.html', 'hotel-direkt-oder-booking.html', 'pricemice-alternative.html'];
 const SEITEN = ['index.html', 'budget.html', 'gruppenkosten.html', 'packliste.html', 'ratgeber.html'].concat(GUIDE_DE);
 
 // Seiten, die es nur auf Deutsch als Adresse gibt (Rechtstexte).
@@ -76,7 +76,8 @@ const META = {
   'bestes-vpn-hotel-buchen.html': { desc: 'bv_meta_desc', ogTitle: 'bv_h1', ogDesc: 'bv_meta_desc' },
   'booking-vpn-legal.html': { desc: 'vl_meta_desc', ogTitle: 'vl_h1', ogDesc: 'vl_meta_desc' },
   'booking-nicht-erstattbar.html': { desc: 'ne_meta_desc', ogTitle: 'ne_h1', ogDesc: 'ne_meta_desc' },
-  'hotel-direkt-oder-booking.html': { desc: 'hd_meta_desc', ogTitle: 'hd_h1', ogDesc: 'hd_meta_desc' }
+  'hotel-direkt-oder-booking.html': { desc: 'hd_meta_desc', ogTitle: 'hd_h1', ogDesc: 'hd_meta_desc' },
+  'pricemice-alternative.html': { desc: 'pm_meta_desc', ogTitle: 'pm_h1', ogDesc: 'pm_meta_desc' }
 };
 
 // FAQ je Seite, in der Reihenfolge auf der Seite. Article-Headline und -Beschreibung
@@ -88,7 +89,11 @@ const ARTICLE = {
   'booking-aus-japan-buchen.html': { h1: 'jp_h1', desc: 'jp_meta_desc', dated: true },
   'booking-indien.html': { h1: 'in_h1', desc: 'in_meta_desc', dated: true },
   'booking-usa.html': { h1: 'us_h1', desc: 'us_meta_desc', dated: true },
-  'booking-laender-ranking.html': { h1: 'rk_h1', desc: 'rk_meta_desc', dated: true },
+  // Kennzahlen Stand 07.12.2026 (214 Abfragen, etwa die Haelfte, Median 1,5 %,
+  // 35 stabile Treffer, Indien 14, USA 10). Die Laender-Tabelle auf der Seite
+  // bleibt die Aufstellung bis 04.11.2026: Median, Schnitt und Maximum je Land
+  // liegen fuer die Abfragen danach nicht vor.
+  'booking-laender-ranking.html': { h1: 'rk_h1', desc: 'rk_meta_desc', dated: true, date: '2026-12-07' },
   // Datenfenster dieser drei Seiten endet am 07.11.2026, deshalb eigenes Datum.
   'booking-tuerkei.html': { h1: 'tr_h1', desc: 'tr_meta_desc', dated: true, date: '2026-11-07' },
   'booking-aegypten.html': { h1: 'eg_h1', desc: 'eg_meta_desc', dated: true, date: '2026-11-07' },
@@ -112,7 +117,10 @@ const ARTICLE = {
   // sichtbaren Standzeile. Uebersetzt, deshalb in SEITEN und nicht in NUR_DEUTSCH.
   'booking-vpn-legal.html': { h1: 'vl_h1', desc: 'vl_meta_desc', dated: true, date: '2026-12-07' },
   'booking-nicht-erstattbar.html': { h1: 'ne_h1', desc: 'ne_meta_desc', dated: true, date: '2026-12-07' },
-  'hotel-direkt-oder-booking.html': { h1: 'hd_h1', desc: 'hd_meta_desc', dated: true, date: '2026-12-07' }
+  'hotel-direkt-oder-booking.html': { h1: 'hd_h1', desc: 'hd_meta_desc', dated: true, date: '2026-12-07' },
+  // Anbieterangaben abgerufen 10.12.2026. PriceMice und Arbitrica nicht selbst
+  // getestet; die Seite zitiert nur die offiziellen Seiten der Anbieter.
+  'pricemice-alternative.html': { h1: 'pm_h1', desc: 'pm_meta_desc', dated: true, date: '2026-12-10' }
 };
 
 const FAQ_PAARE = {
@@ -162,7 +170,9 @@ const FAQ_PAARE = {
   'booking-nicht-erstattbar.html': [['ne_faq1_q', 'ne_faq1_a'], ['ne_faq2_q', 'ne_faq2_a'],
     ['ne_faq3_q', 'ne_faq3_a'], ['ne_faq4_q', 'ne_faq4_a'], ['ne_faq5_q', 'ne_faq5_a']],
   'hotel-direkt-oder-booking.html': [['hd_faq1_q', 'hd_faq1_a'], ['hd_faq2_q', 'hd_faq2_a'],
-    ['hd_faq3_q', 'hd_faq3_a'], ['hd_faq4_q', 'hd_faq4_a'], ['hd_faq5_q', 'hd_faq5_a']]
+    ['hd_faq3_q', 'hd_faq3_a'], ['hd_faq4_q', 'hd_faq4_a'], ['hd_faq5_q', 'hd_faq5_a']],
+  'pricemice-alternative.html': [['pm_faq1_q', 'pm_faq1_a'], ['pm_faq2_q', 'pm_faq2_a'],
+    ['pm_faq3_q', 'pm_faq3_a'], ['pm_faq4_q', 'pm_faq4_a']]
 };
 
 /* ---------------------------------------------------------------- Woerterbuecher */
