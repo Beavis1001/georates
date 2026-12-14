@@ -74,6 +74,14 @@ Each of these states the number of queries it is based on, the period, and its m
 - Booking a hotel more cheaply with a VPN, step by step: https://georates.tech/hotel-vpn-guenstiger-buchen.html
 - Largest recent finds, machine-readable JSON: https://georates.tech/data/bestof.json
 
+### Tool comparisons
+
+Provider claims on these pages were retrieved on 14 Dec 2026 and are not measurements by GeoRates. The GeoRates figures cited there come from the log of 19 Sep–13 Dec 2026.
+
+- Tools that check a Booking.com price from another country: https://georates.tech/booking-preisvergleich-tools.html
+- CahooTravel or GeoRates: https://georates.tech/cahootravel-alternative.html
+- GeoPrice or GeoRates: https://georates.tech/geoprice-alternative.html
+
 All pages exist in English, Spanish, French, Italian and Dutch under /en/, /es/, /fr/, /it/
 and /nl/ with the same file name, for example
 https://georates.tech/en/booking-laender-ranking.html
