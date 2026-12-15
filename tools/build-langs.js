@@ -40,7 +40,7 @@ const SPRACHEN = ['de', 'en', 'es', 'fr', 'it', 'nl'];
 
 // Seiten, die es in allen Sprachen gibt. Die SEO-Ratgeber gehoeren hierher,
 // seit die Texte in en/es/fr/it/nl wirklich uebersetzt sind (nicht nur kopiertes Deutsch).
-const GUIDE_DE = ['booking-laenderpreise.html', 'hotel-vpn-guenstiger-buchen.html', 'booking-aus-japan-buchen.html', 'booking-indien.html', 'booking-usa.html', 'booking-laender-ranking.html', 'booking-tuerkei.html', 'booking-aegypten.html', 'hotel-vpn-eu-geoblocking.html', 'booking-kolumbien.html', 'booking-genius-rabatt.html', 'booking-mobile-rate.html', 'booking-bezahlt-rabatt.html', 'booking-steuern-gebuehren.html', 'booking-landeswaehrung-bezahlen.html', 'kreditkarte-ohne-auslandseinsatzentgelt.html', 'revolut-oder-wise-hotel.html', 'bestes-vpn-hotel-buchen.html', 'booking-vpn-legal.html', 'booking-nicht-erstattbar.html', 'hotel-direkt-oder-booking.html', 'cahootravel-alternative.html', 'geoprice-alternative.html', 'booking-preisvergleich-tools.html'];
+const GUIDE_DE = ['fluege-mit-vpn-guenstiger-buchen.html', 'booking-laenderpreise.html', 'hotel-vpn-guenstiger-buchen.html', 'booking-aus-japan-buchen.html', 'booking-indien.html', 'booking-usa.html', 'booking-laender-ranking.html', 'booking-tuerkei.html', 'booking-aegypten.html', 'hotel-vpn-eu-geoblocking.html', 'booking-kolumbien.html', 'booking-genius-rabatt.html', 'booking-mobile-rate.html', 'booking-bezahlt-rabatt.html', 'booking-steuern-gebuehren.html', 'booking-landeswaehrung-bezahlen.html', 'kreditkarte-ohne-auslandseinsatzentgelt.html', 'revolut-oder-wise-hotel.html', 'bestes-vpn-hotel-buchen.html', 'booking-vpn-legal.html', 'booking-nicht-erstattbar.html', 'hotel-direkt-oder-booking.html', 'cahootravel-alternative.html', 'geoprice-alternative.html', 'booking-preisvergleich-tools.html'];
 const SEITEN = ['index.html', 'budget.html', 'gruppenkosten.html', 'packliste.html', 'ratgeber.html'].concat(GUIDE_DE);
 
 // Seiten, die es nur auf Deutsch als Adresse gibt (Rechtstexte).
@@ -68,6 +68,7 @@ const META = {
   'booking-kolumbien.html':           { desc: 'co_meta_desc', ogTitle: 'co_h1', ogDesc: 'co_meta_desc' },
   'booking-genius-rabatt.html':       { desc: 'ge_meta_desc', ogTitle: 'ge_h1', ogDesc: 'ge_meta_desc' },
   'booking-mobile-rate.html':         { desc: 'mo_meta_desc', ogTitle: 'mo_h1', ogDesc: 'mo_meta_desc' },
+  'fluege-mit-vpn-guenstiger-buchen.html': { desc: 'fl_meta_desc', ogTitle: 'fl_h1', ogDesc: 'fl_meta_desc' },
   'booking-bezahlt-rabatt.html':      { desc: 'bz_meta_desc', ogTitle: 'bz_h1', ogDesc: 'bz_meta_desc' },
   'booking-steuern-gebuehren.html':   { desc: 'sg_meta_desc', ogTitle: 'sg_h1', ogDesc: 'sg_meta_desc' },
   'booking-landeswaehrung-bezahlen.html': { desc: 'lw_meta_desc', ogTitle: 'lw_h1', ogDesc: 'lw_meta_desc' },
@@ -122,7 +123,9 @@ const ARTICLE = {
   // Arbitrica) abgerufen am 14.12.2026, nicht selbst getestet.
   'cahootravel-alternative.html': { h1: 'ca_h1', desc: 'ca_meta_desc', dated: true, date: '2026-12-14' },
   'geoprice-alternative.html': { h1: 'gp_h1', desc: 'gp_meta_desc', dated: true, date: '2026-12-14' },
-  'booking-preisvergleich-tools.html': { h1: 'pt_h1', desc: 'pt_meta_desc', dated: true, date: '2026-12-14' }
+  'booking-preisvergleich-tools.html': { h1: 'pt_h1', desc: 'pt_meta_desc', dated: true, date: '2026-12-14' },
+  // Eigene Messreihe an fuenf Fluggesellschaften, erhoben am 22.11.2026 - kein Log-Auszug.
+  'fluege-mit-vpn-guenstiger-buchen.html': { h1: 'fl_h1', desc: 'fl_meta_desc', dated: true, date: '2026-11-22' }
 };
 
 const FAQ_PAARE = {
@@ -178,7 +181,9 @@ const FAQ_PAARE = {
   'geoprice-alternative.html': [['gp_faq1_q', 'gp_faq1_a'], ['gp_faq2_q', 'gp_faq2_a'],
     ['gp_faq3_q', 'gp_faq3_a'], ['gp_faq4_q', 'gp_faq4_a'], ['gp_faq5_q', 'gp_faq5_a']],
   'booking-preisvergleich-tools.html': [['pt_faq1_q', 'pt_faq1_a'], ['pt_faq2_q', 'pt_faq2_a'],
-    ['pt_faq3_q', 'pt_faq3_a'], ['pt_faq4_q', 'pt_faq4_a'], ['pt_faq5_q', 'pt_faq5_a']]
+    ['pt_faq3_q', 'pt_faq3_a'], ['pt_faq4_q', 'pt_faq4_a'], ['pt_faq5_q', 'pt_faq5_a']],
+  'fluege-mit-vpn-guenstiger-buchen.html': [['fl_faq1_q', 'fl_faq1_a'], ['fl_faq2_q', 'fl_faq2_a'],
+    ['fl_faq3_q', 'fl_faq3_a'], ['fl_faq4_q', 'fl_faq4_a'], ['fl_faq5_q', 'fl_faq5_a']]
 };
 
 /* ---------------------------------------------------------------- Woerterbuecher */
