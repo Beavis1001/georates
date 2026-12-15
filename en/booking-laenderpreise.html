@@ -37,7 +37,7 @@
 {"@context":"https://schema.org","@type":"Article","headline":"Booking.com country prices: what they are and how often they are worth it","description":"Why Booking.com shows different prices by country, why a VPN inside the EU rarely helps, and how often another country was actually cheaper in real measurements.","inLanguage":"en","author":{"@type":"Organization","name":"GeoRates"},"publisher":{"@type":"Organization","name":"GeoRates"},"mainEntityOfPage":"https://georates.tech/en/booking-laenderpreise.html","datePublished":"2026-12-13","dateModified":"2026-12-13"}
 </script>
 <script type="application/ld+json" data-i18n-ld="faq">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does Booking.com really show different prices by country?","acceptedAnswer":{"@type":"Answer","text":"Yes. Hotels can set country discounts from 5% for certain markets. In the reliable checks from 19 Nov to 13 Dec 2026, another country was at least 1% cheaper in 10 of 24 cases. The median was 0.65%."}},{"@type":"Question","name":"Is a VPN inside the EU worth it?","acceptedAnswer":{"@type":"Answer","text":"Usually not. The EU Geo-blocking Regulation forbids different prices by place of residence inside the EU. Countries outside the EEA are the interesting ones. What the measurements show is in the guide to a VPN inside the EU."}},{"@type":"Question","name":"Which country is cheapest on Booking.com?","acceptedAnswer":{"@type":"Answer","text":"In the 19 Nov–13 Dec 2026 window, most often India (6 times, median 5.05%). Georgia, Japan, Egypt and Vietnam once each. The USA, Colombia and Argentina were not the cheapest country by at least 1% in this window. The sample is small; only a check says which country leads for your hotel."}},{"@type":"Question","name":"Do I need a VPN to compare?","acceptedAnswer":{"@type":"Answer","text":"No. GeoRates fetches the prices from every country for you. You only need a VPN if you want to book the price you found yourself."}},{"@type":"Question","name":"Why does GeoRates sometimes say “no difference” when a country is slightly cheaper?","acceptedAnswer":{"@type":"Answer","text":"Gaps below 1% usually come from rounding in the currency conversion, and they are not real when you pay."}}]}
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does Booking.com really show different prices by country?","acceptedAnswer":{"@type":"Answer","text":"Yes. Hotels can set country discounts from 5% for certain markets. In 10 of 24 reliable checks from 19 Nov to 13 Dec 2026, another country was at least 1% cheaper. The median across these 24 checks was 0.65%."}},{"@type":"Question","name":"Is a VPN inside the EU worth it?","acceptedAnswer":{"@type":"Answer","text":"Usually not. The EU Geo-blocking Regulation forbids different prices by place of residence inside the EU. Countries outside the EEA are the interesting ones. What the measurements show is in the guide to a VPN inside the EU."}},{"@type":"Question","name":"Which country is cheapest on Booking.com?","acceptedAnswer":{"@type":"Answer","text":"In the 19 Nov–13 Dec 2026 window (24 checks with a computable saving), most often India: 6 times, median 5.05%. Four further countries with one hit each (Georgia, Japan, Egypt, Vietnam), 2.0–7.0%. The USA, Colombia and Argentina were not the cheapest country by at least 1% in these 24 checks. The sample is small; only a check says which country leads for your hotel."}},{"@type":"Question","name":"Do I need a VPN to compare?","acceptedAnswer":{"@type":"Answer","text":"No. GeoRates fetches the prices from every country for you. You only need a VPN if you want to book the price you found yourself."}},{"@type":"Question","name":"Why does GeoRates sometimes say “no difference” when a country is slightly cheaper?","acceptedAnswer":{"@type":"Answer","text":"Gaps below 1% usually come from rounding in the currency conversion, and they are not real when you pay."}}]}
 </script>
 </head>
 <body>
@@ -70,45 +70,30 @@
   </ul>
 
   <table>
-    <caption data-i18n="lp_cap">How often the country was cheapest by at least 1%, and the median of those hits. GeoRates log, 19 Nov–13 Dec 2026. With one hit, the median is that one value.</caption>
+    <caption data-i18n="lp_cap">How often the country was cheapest by at least 1%. 24 checks with a computable saving, 19 Nov–13 Dec 2026. The median is only for the six India hits. The four single hits are a range.</caption>
     <thead>
       <tr>
         <th scope="col" data-i18n="lp_th_land">Country</th>
         <th scope="col" data-i18n="lp_th_n">Hits</th>
-        <th scope="col" data-i18n="lp_th_avg">Median</th>
+        <th scope="col" data-i18n="lp_th_avg">Saving</th>
       </tr>
     </thead>
     <tbody>
       <tr>
         <td data-i18n="lp_c_us">India</td>
         <td data-i18n="lp_c_us_n">6</td>
-        <td data-i18n="lp_c_us_avg">5.05%</td>
+        <td data-i18n="lp_c_us_avg">Median 5.05%</td>
       </tr>
       <tr>
-        <td data-i18n="lp_c_in">Georgia</td>
-        <td data-i18n="lp_c_in_n">1</td>
-        <td data-i18n="lp_c_in_avg">7.0%</td>
-      </tr>
-      <tr>
-        <td data-i18n="lp_c_jp">Japan</td>
-        <td data-i18n="lp_c_jp_n">1</td>
-        <td data-i18n="lp_c_jp_avg">3.7%</td>
-      </tr>
-      <tr>
-        <td data-i18n="lp_c_co">Egypt</td>
-        <td data-i18n="lp_c_co_n">1</td>
-        <td data-i18n="lp_c_co_avg">2.6%</td>
-      </tr>
-      <tr>
-        <td data-i18n="lp_c_ar">Vietnam</td>
-        <td data-i18n="lp_c_ar_n">1</td>
-        <td data-i18n="lp_c_ar_avg">2.0%</td>
+        <td data-i18n="lp_c_in">four further countries with one hit each (Georgia, Japan, Egypt, Vietnam)</td>
+        <td data-i18n="lp_c_in_n">4</td>
+        <td data-i18n="lp_c_in_avg">2.0–7.0%</td>
       </tr>
     </tbody>
   </table>
 
   <p data-i18n="lp_ausreisser">We no longer quote a single maximum from before 19 Nov 2026. Four finds that were remeasured after the parser fix dissolved and are not in the table. The prices above are those on the hotel page; extra fees may differ by country.</p>
-  <p data-i18n="lp_korrektur">Why this window: on 11 Nov 2026 and on 19 Nov 2026 two bugs in the price parser were fixed, each time with the cache cleared. Prices read before that are not reliable, including as a “4 November snapshot”. From 19 Nov to 13 Dec 2026, another country was at least 1% cheaper in 10 of 24 checks with a computable saving. The median was 0.65%. The table above is exactly that window, with no mean and no maximum.</p>
+  <p data-i18n="lp_korrektur">Why this window: on 11 Nov 2026 and on 19 Nov 2026 two bugs in the price parser were fixed, each time with the cache cleared. Prices read before that are not reliable, including as a “4 November snapshot”. From 19 Nov to 13 Dec 2026, another country was at least 1% cheaper in 10 of 24 checks with a computable saving. The median across these 24 checks was 0.65%. The table above is exactly that window, with no mean and no maximum. A median is shown only for the six India hits.</p>
 
   <p data-i18n="lp_forum_lead">For comparison, our earlier sample published in a forum (49 measurements from late July to September 2026, before the Genius correction, so only partly reliable):</p>
   <ul>
@@ -136,11 +121,11 @@
 
   <h2 data-i18n="lp_h2_faq">Frequently asked questions</h2>
   <h3 data-i18n="lp_faq1_q">Does Booking.com really show different prices by country?</h3>
-  <p data-i18n="lp_faq1_a">Yes. Hotels can set country discounts from 5% for certain markets. In the reliable checks from 19 Nov to 13 Dec 2026, another country was at least 1% cheaper in 10 of 24 cases. The median was 0.65%.</p>
+  <p data-i18n="lp_faq1_a">Yes. Hotels can set country discounts from 5% for certain markets. In 10 of 24 reliable checks from 19 Nov to 13 Dec 2026, another country was at least 1% cheaper. The median across these 24 checks was 0.65%.</p>
   <h3 data-i18n="lp_faq2_q">Is a VPN inside the EU worth it?</h3>
   <p data-i18n="lp_faq2_a">Usually not. The EU Geo-blocking Regulation forbids different prices by place of residence inside the EU. Countries outside the EEA are the interesting ones. What the measurements show is in the <a href="/en/hotel-vpn-eu-geoblocking.html">guide to a VPN inside the EU</a>.</p>
   <h3 data-i18n="lp_faq3_q">Which country is cheapest on Booking.com?</h3>
-  <p data-i18n="lp_faq3_a">In the 19 Nov–13 Dec 2026 window, most often India (6 times, median 5.05%). Georgia, Japan, Egypt and Vietnam once each. The USA, Colombia and Argentina were not the cheapest country by at least 1% in this window. The sample is small; only a check says which country leads for your hotel.</p>
+  <p data-i18n="lp_faq3_a">In the 19 Nov–13 Dec 2026 window (24 checks with a computable saving), most often India: 6 times, median 5.05%. Four further countries with one hit each (Georgia, Japan, Egypt, Vietnam), 2.0–7.0%. The USA, Colombia and Argentina were not the cheapest country by at least 1% in these 24 checks. The sample is small; only a check says which country leads for your hotel.</p>
   <h3 data-i18n="lp_faq4_q">Do I need a VPN to compare?</h3>
   <p data-i18n="lp_faq4_a">No. GeoRates fetches the prices from every country for you. You only need a VPN if you want to book the price you found yourself.</p>
   <h3 data-i18n="lp_faq5_q">Why does GeoRates sometimes say “no difference” when a country is slightly cheaper?</h3>

@@ -40,10 +40,10 @@ few hits a single outlier is the least reliable figure.
 
 - In 10 of 24 checks (41.7%) another country was at least 1% cheaper; in 2 cases (8.3%) at least 10%.
 - The median saving across the 24 checks was 0.65%.
-- Cheapest country: India 6 times (median 5.05%, five of them stable on a second fetch). One hit
-  each: Georgia 7.0% (second fetch not stable), Japan 3.7% (stable), Egypt 2.6% (not checked
-  twice), Vietnam 2.0% (second fetch 6.7% to 2%). The USA, Colombia, Argentina, Peru and Mexico
-  had no hit of at least 1% in this window.
+- Cheapest country: India 6 times (median 5.05%, five of them stable on a second fetch). Four
+  further countries had one hit each (Georgia, Japan, Egypt, Vietnam), from 2.0% to 7.0%. That
+  range is not a median: a single case is not a typical value. Only the Japan hit was confirmed
+  stable. The USA, Colombia, Argentina, Peru and Mexico had no hit of at least 1% in these 24 checks.
 - Six hits held on a second fetch (India 5, Japan 1).
 - No EU country is in the table. The EU Geo-blocking Regulation forbids pricing by country of
   residence inside the EU, so switching from Germany to Spain changes nothing. An EU hotel can
