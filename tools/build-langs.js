@@ -40,7 +40,7 @@ const SPRACHEN = ['de', 'en', 'es', 'fr', 'it', 'nl'];
 
 // Seiten, die es in allen Sprachen gibt. Die SEO-Ratgeber gehoeren hierher,
 // seit die Texte in en/es/fr/it/nl wirklich uebersetzt sind (nicht nur kopiertes Deutsch).
-const GUIDE_DE = ['fluege-mit-vpn-guenstiger-buchen.html', 'booking-laenderpreise.html', 'hotel-vpn-guenstiger-buchen.html', 'booking-aus-japan-buchen.html', 'booking-indien.html', 'booking-usa.html', 'booking-laender-ranking.html', 'booking-tuerkei.html', 'booking-aegypten.html', 'hotel-vpn-eu-geoblocking.html', 'booking-kolumbien.html', 'booking-genius-rabatt.html', 'booking-mobile-rate.html', 'booking-bezahlt-rabatt.html', 'booking-steuern-gebuehren.html', 'booking-landeswaehrung-bezahlen.html', 'kreditkarte-ohne-auslandseinsatzentgelt.html', 'revolut-oder-wise-hotel.html', 'bestes-vpn-hotel-buchen.html', 'booking-vpn-legal.html', 'booking-nicht-erstattbar.html', 'hotel-direkt-oder-booking.html', 'cahootravel-alternative.html', 'geoprice-alternative.html', 'booking-preisvergleich-tools.html'];
+const GUIDE_DE = ['fluege-mit-vpn-guenstiger-buchen.html', 'booking-laenderpreise.html', 'hotel-vpn-guenstiger-buchen.html', 'booking-aus-japan-buchen.html', 'booking-indien.html', 'booking-usa.html', 'booking-laender-ranking.html', 'booking-tuerkei.html', 'booking-aegypten.html', 'hotel-vpn-eu-geoblocking.html', 'booking-kolumbien.html', 'booking-genius-rabatt.html', 'booking-mobile-rate.html', 'booking-bezahlt-rabatt.html', 'booking-steuern-gebuehren.html', 'booking-landeswaehrung-bezahlen.html', 'kreditkarte-ohne-auslandseinsatzentgelt.html', 'revolut-oder-wise-hotel.html', 'bestes-vpn-hotel-buchen.html', 'booking-vpn-legal.html', 'booking-nicht-erstattbar.html', 'hotel-direkt-oder-booking.html', 'cahootravel-alternative.html', 'geoprice-alternative.html', 'booking-preisvergleich-tools.html', 'pricemice-alternative.html'];
 const SEITEN = ['index.html', 'budget.html', 'gruppenkosten.html', 'packliste.html', 'ratgeber.html'].concat(GUIDE_DE);
 
 // Seiten, die es nur auf Deutsch als Adresse gibt (Rechtstexte).
@@ -81,19 +81,23 @@ const META = {
   // Tool-Vergleiche, Article-Datum 14.12.2026. Anbieterangaben abgerufen am selben Tag.
   'cahootravel-alternative.html': { desc: 'ca_meta_desc', ogTitle: 'ca_h1', ogDesc: 'ca_meta_desc' },
   'geoprice-alternative.html': { desc: 'gp_meta_desc', ogTitle: 'gp_h1', ogDesc: 'gp_meta_desc' },
-  'booking-preisvergleich-tools.html': { desc: 'pt_meta_desc', ogTitle: 'pt_h1', ogDesc: 'pt_meta_desc' }
+  'booking-preisvergleich-tools.html': { desc: 'pt_meta_desc', ogTitle: 'pt_h1', ogDesc: 'pt_meta_desc' },
+  'pricemice-alternative.html': { desc: 'pm_meta_desc', ogTitle: 'pm_h1', ogDesc: 'pm_meta_desc' },
+  'fluege-mit-vpn-guenstiger-buchen.html': { desc: 'fl_meta_desc', ogTitle: 'fl_h1', ogDesc: 'fl_meta_desc' }
 };
 
 // FAQ je Seite, in der Reihenfolge auf der Seite. Article-Headline und -Beschreibung
 // kommen aus ARTICLE, damit die Auszeichnung wortgleich mit dem sichtbaren Text ist.
 const ARTICLE = {
   'ratgeber.html': { h1: 'rat_h1', desc: 'rat_og_desc' },
-  'booking-laenderpreise.html': { h1: 'lp_h1', desc: 'lp_meta_desc', dated: true },
-  'hotel-vpn-guenstiger-buchen.html': { h1: 'vpn_h1', desc: 'vpn_meta_desc', dated: true },
-  'booking-aus-japan-buchen.html': { h1: 'jp_h1', desc: 'jp_meta_desc', dated: true },
-  'booking-indien.html': { h1: 'in_h1', desc: 'in_meta_desc', dated: true },
-  'booking-usa.html': { h1: 'us_h1', desc: 'us_meta_desc', dated: true },
-  'booking-laender-ranking.html': { h1: 'rk_h1', desc: 'rk_meta_desc', dated: true },
+  // Datenfenster 19.11.-13.12.2026, letzte ausgewertete Abfrage.
+  'booking-laenderpreise.html': { h1: 'lp_h1', desc: 'lp_meta_desc', dated: true, date: '2026-12-13' },
+  'hotel-vpn-guenstiger-buchen.html': { h1: 'vpn_h1', desc: 'vpn_meta_desc', dated: true, date: '2026-12-13' },
+  'booking-aus-japan-buchen.html': { h1: 'jp_h1', desc: 'jp_meta_desc', dated: true, date: '2026-12-13' },
+  'booking-indien.html': { h1: 'in_h1', desc: 'in_meta_desc', dated: true, date: '2026-12-13' },
+  'booking-usa.html': { h1: 'us_h1', desc: 'us_meta_desc', dated: true, date: '2026-12-13' },
+  // Dieselbe letzte Abfrage. Schnitt und Maximum stehen nicht in der Tabelle.
+  'booking-laender-ranking.html': { h1: 'rk_h1', desc: 'rk_meta_desc', dated: true, date: '2026-12-13' },
   // Datenfenster dieser drei Seiten endet am 07.11.2026, deshalb eigenes Datum.
   'booking-tuerkei.html': { h1: 'tr_h1', desc: 'tr_meta_desc', dated: true, date: '2026-11-07' },
   'booking-aegypten.html': { h1: 'eg_h1', desc: 'eg_meta_desc', dated: true, date: '2026-11-07' },
@@ -125,7 +129,9 @@ const ARTICLE = {
   'geoprice-alternative.html': { h1: 'gp_h1', desc: 'gp_meta_desc', dated: true, date: '2026-12-14' },
   'booking-preisvergleich-tools.html': { h1: 'pt_h1', desc: 'pt_meta_desc', dated: true, date: '2026-12-14' },
   // Eigene Messreihe an fuenf Fluggesellschaften, erhoben am 22.11.2026 - kein Log-Auszug.
-  'fluege-mit-vpn-guenstiger-buchen.html': { h1: 'fl_h1', desc: 'fl_meta_desc', dated: true, date: '2026-11-22' }
+  'fluege-mit-vpn-guenstiger-buchen.html': { h1: 'fl_h1', desc: 'fl_meta_desc', dated: true, date: '2026-11-22' },
+  // Anbieterangaben abgerufen am 10.12.2026. Article-Datum gleich diesem Stand.
+  'pricemice-alternative.html': { h1: 'pm_h1', desc: 'pm_meta_desc', dated: true, date: '2026-12-10' }
 };
 
 const FAQ_PAARE = {
@@ -183,7 +189,9 @@ const FAQ_PAARE = {
   'booking-preisvergleich-tools.html': [['pt_faq1_q', 'pt_faq1_a'], ['pt_faq2_q', 'pt_faq2_a'],
     ['pt_faq3_q', 'pt_faq3_a'], ['pt_faq4_q', 'pt_faq4_a'], ['pt_faq5_q', 'pt_faq5_a']],
   'fluege-mit-vpn-guenstiger-buchen.html': [['fl_faq1_q', 'fl_faq1_a'], ['fl_faq2_q', 'fl_faq2_a'],
-    ['fl_faq3_q', 'fl_faq3_a'], ['fl_faq4_q', 'fl_faq4_a'], ['fl_faq5_q', 'fl_faq5_a']]
+    ['fl_faq3_q', 'fl_faq3_a'], ['fl_faq4_q', 'fl_faq4_a'], ['fl_faq5_q', 'fl_faq5_a']],
+  'pricemice-alternative.html': [['pm_faq1_q', 'pm_faq1_a'], ['pm_faq2_q', 'pm_faq2_a'],
+    ['pm_faq3_q', 'pm_faq3_a'], ['pm_faq4_q', 'pm_faq4_a']]
 };
 
 /* ---------------------------------------------------------------- Woerterbuecher */
