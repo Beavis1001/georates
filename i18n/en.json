@@ -1856,7 +1856,7 @@
   "fl_vpn_text": "During the measurement our VPN reported the location Bangkok, Thailand. We had the same IP address checked by two independent services at the same moment:",
   "fl_vpn_li1": "VPN display: <strong>Thailand</strong>",
   "fl_vpn_li2": "ipinfo.io: <strong>Singapore</strong>",
-  "fl_vpn_li3": "ifconfig.co: <strong>USA</strong>",
+  "fl_vpn_li3": "ifconfig.co: <strong>United States</strong>",
   "fl_vpn_fazit": "Three sources, three countries. If it is not even clear which country the airline sees you as, any claim about \"prices from country X\" should be treated with caution. That probably also explains why such tests turn out so differently across publications.",
   "fl_h2_fazit": "Our conclusion",
   "fl_fazit_text": "With flights it is not the IP address that matters but the country of sale of the website - and far from all airlines run those separately. Anyone who wants to try does not need a VPN: it is enough to switch the country version in the address bar, while making sure it is the same fare.",

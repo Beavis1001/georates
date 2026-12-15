@@ -1856,7 +1856,7 @@
   "fl_vpn_text": "Durante la misurazione la nostra VPN indicava Bangkok, in Thailandia. Abbiamo fatto controllare lo stesso indirizzo IP, nello stesso momento, da due servizi indipendenti:",
   "fl_vpn_li1": "Indicazione della VPN: <strong>Thailandia</strong>",
   "fl_vpn_li2": "ipinfo.io: <strong>Singapore</strong>",
-  "fl_vpn_li3": "ifconfig.co: <strong>USA</strong>",
+  "fl_vpn_li3": "ifconfig.co: <strong>Stati Uniti</strong>",
   "fl_vpn_fazit": "Tre fonti, tre paesi. Se non è nemmeno chiaro come quale paese la compagnia ti veda, ogni affermazione sui «prezzi dal paese X» va presa con cautela. Questo spiega probabilmente anche perché questi test diano risultati così diversi a seconda della testata.",
   "fl_h2_fazit": "La nostra conclusione",
   "fl_fazit_text": "Nei voli non conta l'indirizzo IP, ma il paese di vendita del sito, e non tutte le compagnie li tengono separati. Chi vuole provarci non ha bisogno di una VPN: basta cambiare la versione nazionale nella barra degli indirizzi, facendo attenzione che sia la stessa tariffa.",

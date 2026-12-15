@@ -1855,7 +1855,7 @@
   "fl_h2_vpn": "Un hallazgo lateral: puede que ni tu VPN sepa dónde está",
   "fl_vpn_text": "Durante la medición, nuestro VPN indicaba Bangkok, Tailandia. Hicimos comprobar la misma dirección IP, en el mismo momento, por dos servicios independientes:",
   "fl_vpn_li1": "Indicación del VPN: <strong>Tailandia</strong>",
-  "fl_vpn_li2": "ipinfo.io: <strong>Singapur</strong>",
+  "fl_vpn_li2": "Según ipinfo.io: <strong>Singapur</strong>",
   "fl_vpn_li3": "ifconfig.co: <strong>EE. UU.</strong>",
   "fl_vpn_fazit": "Tres fuentes, tres países. Si ni siquiera está claro como qué país te ve la aerolínea, cualquier afirmación sobre «precios desde el país X» merece cautela. Eso explica probablemente por qué estas pruebas salen tan distintas según la publicación.",
   "fl_h2_fazit": "Nuestra conclusión",
