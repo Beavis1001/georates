@@ -1,7 +1,7 @@
 {
   "hinweis": "Erzeugt von tools/fetch-bestof.js - nicht von Hand aendern.",
-  "stand": "2026-12-14",
-  "suchenGesamt": 345,
+  "stand": "2026-12-16",
+  "suchenGesamt": 349,
   "eintraege": [
     {
       "hotel": "ADEA Lifestyle Suites Fieberbrunn",
@@ -81,15 +81,15 @@
       "resultId": "hLAIDqGNtsr_"
     },
     {
-      "hotel": "Royal Palm Hotel",
-      "hotelLand": "HR",
-      "land": "US",
+      "hotel": "Sun Outdoors Arches Gateway",
+      "hotelLand": "US",
+      "land": "LK",
       "baseline": "DE",
-      "pct": 9.5,
-      "euro": 112.8,
-      "basisEuro": 1187.78,
-      "datum": "2026-11-05",
-      "resultId": "r70vBuGXDitQ"
+      "pct": 9.7,
+      "euro": 28.56,
+      "basisEuro": 295.71,
+      "datum": "2026-12-15",
+      "resultId": "IoNQPGxCB24M"
     }
   ]
 }
