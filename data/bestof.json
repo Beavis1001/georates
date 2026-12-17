@@ -1,6 +1,6 @@
 {
   "hinweis": "Erzeugt von tools/fetch-bestof.js - nicht von Hand aendern.",
-  "stand": "2026-12-16",
+  "stand": "2026-12-17",
   "suchenGesamt": 349,
   "eintraege": [
     {
@@ -13,17 +13,6 @@
       "basisEuro": 7158.9,
       "datum": "2026-11-09",
       "resultId": "uzJVZAI9Gw3W"
-    },
-    {
-      "hotel": "Borneo Natural Sukau Bilit Resort",
-      "hotelLand": "MY",
-      "land": "AR",
-      "baseline": "DE",
-      "pct": 17,
-      "euro": 77.33,
-      "basisEuro": 455,
-      "datum": "2026-11-01",
-      "resultId": "L1G5AFEOY8jj"
     },
     {
       "hotel": "The Gantry Hotel, formerly Z Hotel NYC",
@@ -90,6 +79,17 @@
       "basisEuro": 295.71,
       "datum": "2026-12-15",
       "resultId": "IoNQPGxCB24M"
+    },
+    {
+      "hotel": "Royal Palm Hotel",
+      "hotelLand": "HR",
+      "land": "US",
+      "baseline": "DE",
+      "pct": 9.5,
+      "euro": 112.8,
+      "basisEuro": 1187.78,
+      "datum": "2026-11-05",
+      "resultId": "r70vBuGXDitQ"
     }
   ]
 }
