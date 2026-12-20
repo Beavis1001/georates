@@ -1,7 +1,7 @@
 {
   "hinweis": "Erzeugt von tools/fetch-bestof.js - nicht von Hand aendern.",
-  "stand": "2026-12-19",
-  "suchenGesamt": 355,
+  "stand": "2026-12-20",
+  "suchenGesamt": 356,
   "eintraege": [
     {
       "hotel": "ADEA Lifestyle Suites Fieberbrunn",
@@ -59,6 +59,17 @@
       "resultId": "wGSFitG8fhvB"
     },
     {
+      "hotel": "TINTORETTO 1 CON TERRAZZA SOPRA IL TETTO, 3 bagni, 3 grandi camere da letto, SUP",
+      "hotelLand": "IT",
+      "land": "JP",
+      "baseline": "DE",
+      "pct": 11.2,
+      "euro": 126.63,
+      "basisEuro": 1132,
+      "datum": "2026-12-19",
+      "resultId": "HIbosyU3FCkw"
+    },
+    {
       "hotel": "DAS SIEBEN - Adults Only",
       "hotelLand": "AT",
       "land": "IN",
@@ -79,17 +90,6 @@
       "basisEuro": 2674.83,
       "datum": "2026-11-15",
       "resultId": "hLAIDqGNtsr_"
-    },
-    {
-      "hotel": "Sun Outdoors Arches Gateway",
-      "hotelLand": "US",
-      "land": "LK",
-      "baseline": "DE",
-      "pct": 9.7,
-      "euro": 28.56,
-      "basisEuro": 295.71,
-      "datum": "2026-12-15",
-      "resultId": "IoNQPGxCB24M"
     }
   ]
 }
