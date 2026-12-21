@@ -1,7 +1,7 @@
 {
   "hinweis": "Erzeugt von tools/fetch-bestof.js - nicht von Hand aendern.",
-  "stand": "2026-12-20",
-  "suchenGesamt": 356,
+  "stand": "2026-12-21",
+  "suchenGesamt": 360,
   "eintraege": [
     {
       "hotel": "ADEA Lifestyle Suites Fieberbrunn",
@@ -13,17 +13,6 @@
       "basisEuro": 7158.9,
       "datum": "2026-11-09",
       "resultId": "uzJVZAI9Gw3W"
-    },
-    {
-      "hotel": "The Gantry Hotel, formerly Z Hotel NYC",
-      "hotelLand": "US",
-      "land": "CO",
-      "baseline": "DE",
-      "pct": 14.5,
-      "euro": 53.02,
-      "basisEuro": 366.84,
-      "datum": "2026-11-05",
-      "resultId": "zquNKwZ6BRpi"
     },
     {
       "hotel": "Centara Reserve Samui",
@@ -90,6 +79,17 @@
       "basisEuro": 2674.83,
       "datum": "2026-11-15",
       "resultId": "hLAIDqGNtsr_"
+    },
+    {
+      "hotel": "Sun Outdoors Arches Gateway",
+      "hotelLand": "US",
+      "land": "LK",
+      "baseline": "DE",
+      "pct": 9.7,
+      "euro": 28.56,
+      "basisEuro": 295.71,
+      "datum": "2026-12-15",
+      "resultId": "IoNQPGxCB24M"
     }
   ]
 }
