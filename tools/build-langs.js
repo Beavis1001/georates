@@ -40,7 +40,7 @@ const SPRACHEN = ['de', 'en', 'es', 'fr', 'it', 'nl'];
 
 // Seiten, die es in allen Sprachen gibt. Die SEO-Ratgeber gehoeren hierher,
 // seit die Texte in en/es/fr/it/nl wirklich uebersetzt sind (nicht nur kopiertes Deutsch).
-const GUIDE_DE = ['fluege-mit-vpn-guenstiger-buchen.html', 'booking-laenderpreise.html', 'hotel-vpn-guenstiger-buchen.html', 'booking-aus-japan-buchen.html', 'booking-indien.html', 'booking-usa.html', 'booking-laender-ranking.html', 'booking-tuerkei.html', 'booking-aegypten.html', 'hotel-vpn-eu-geoblocking.html', 'booking-kolumbien.html', 'booking-genius-rabatt.html', 'booking-mobile-rate.html', 'booking-bezahlt-rabatt.html', 'booking-steuern-gebuehren.html', 'booking-landeswaehrung-bezahlen.html', 'kreditkarte-ohne-auslandseinsatzentgelt.html', 'revolut-oder-wise-hotel.html', 'bestes-vpn-hotel-buchen.html', 'booking-vpn-legal.html', 'booking-nicht-erstattbar.html', 'hotel-direkt-oder-booking.html', 'cahootravel-alternative.html', 'geoprice-alternative.html', 'booking-preisvergleich-tools.html', 'pricemice-alternative.html'];
+const GUIDE_DE = ['fluege-mit-vpn-guenstiger-buchen.html', 'booking-laenderpreise.html', 'hotel-vpn-guenstiger-buchen.html', 'booking-aus-japan-buchen.html', 'booking-indien.html', 'booking-usa.html', 'booking-laender-ranking.html', 'booking-tuerkei.html', 'booking-aegypten.html', 'hotel-vpn-eu-geoblocking.html', 'booking-kolumbien.html', 'booking-genius-rabatt.html', 'booking-mobile-rate.html', 'booking-bezahlt-rabatt.html', 'booking-steuern-gebuehren.html', 'booking-landeswaehrung-bezahlen.html', 'kreditkarte-ohne-auslandseinsatzentgelt.html', 'revolut-oder-wise-hotel.html', 'bestes-vpn-hotel-buchen.html', 'booking-vpn-legal.html', 'booking-nicht-erstattbar.html', 'hotel-direkt-oder-booking.html', 'cahootravel-alternative.html', 'geoprice-alternative.html', 'booking-preisvergleich-tools.html', 'pricemice-alternative.html', 'booking-georgien.html', 'booking-hotelketten-laenderpreise.html', 'booking-deutschland-am-guenstigsten.html'];
 const SEITEN = ['index.html', 'budget.html', 'gruppenkosten.html', 'packliste.html', 'ratgeber.html'].concat(GUIDE_DE);
 
 // Seiten, die es nur auf Deutsch als Adresse gibt (Rechtstexte).
@@ -83,7 +83,11 @@ const META = {
   'geoprice-alternative.html': { desc: 'gp_meta_desc', ogTitle: 'gp_h1', ogDesc: 'gp_meta_desc' },
   'booking-preisvergleich-tools.html': { desc: 'pt_meta_desc', ogTitle: 'pt_h1', ogDesc: 'pt_meta_desc' },
   'pricemice-alternative.html': { desc: 'pm_meta_desc', ogTitle: 'pm_h1', ogDesc: 'pm_meta_desc' },
-  'fluege-mit-vpn-guenstiger-buchen.html': { desc: 'fl_meta_desc', ogTitle: 'fl_h1', ogDesc: 'fl_meta_desc' }
+  'fluege-mit-vpn-guenstiger-buchen.html': { desc: 'fl_meta_desc', ogTitle: 'fl_h1', ogDesc: 'fl_meta_desc' },
+  // Datenfenster 19.11.-20.12.2026, 40 berechenbare Abfragen. Article-Datum 21.12.2026.
+  'booking-georgien.html': { desc: 'gg_meta_desc', ogTitle: 'gg_h1', ogDesc: 'gg_meta_desc' },
+  'booking-hotelketten-laenderpreise.html': { desc: 'hk_meta_desc', ogTitle: 'hk_h1', ogDesc: 'hk_meta_desc' },
+  'booking-deutschland-am-guenstigsten.html': { desc: 'dg_meta_desc', ogTitle: 'dg_h1', ogDesc: 'dg_meta_desc' }
 };
 
 // FAQ je Seite, in der Reihenfolge auf der Seite. Article-Headline und -Beschreibung
@@ -131,7 +135,12 @@ const ARTICLE = {
   // Eigene Messreihe an fuenf Fluggesellschaften, erhoben am 22.11.2026 - kein Log-Auszug.
   'fluege-mit-vpn-guenstiger-buchen.html': { h1: 'fl_h1', desc: 'fl_meta_desc', dated: true, date: '2026-11-22' },
   // Anbieterangaben abgerufen am 10.12.2026. Article-Datum gleich diesem Stand.
-  'pricemice-alternative.html': { h1: 'pm_h1', desc: 'pm_meta_desc', dated: true, date: '2026-12-10' }
+  'pricemice-alternative.html': { h1: 'pm_h1', desc: 'pm_meta_desc', dated: true, date: '2026-12-10' },
+  // Datenfenster 19.11.-20.12.2026, 40 berechenbare Abfragen. Article-Datum gleich
+  // der sichtbaren Standzeile 21.12.2026. Einzeltreffer ohne Median.
+  'booking-georgien.html': { h1: 'gg_h1', desc: 'gg_meta_desc', dated: true, date: '2026-12-21' },
+  'booking-hotelketten-laenderpreise.html': { h1: 'hk_h1', desc: 'hk_meta_desc', dated: true, date: '2026-12-21' },
+  'booking-deutschland-am-guenstigsten.html': { h1: 'dg_h1', desc: 'dg_meta_desc', dated: true, date: '2026-12-21' }
 };
 
 const FAQ_PAARE = {
@@ -191,7 +200,13 @@ const FAQ_PAARE = {
   'fluege-mit-vpn-guenstiger-buchen.html': [['fl_faq1_q', 'fl_faq1_a'], ['fl_faq2_q', 'fl_faq2_a'],
     ['fl_faq3_q', 'fl_faq3_a'], ['fl_faq4_q', 'fl_faq4_a'], ['fl_faq5_q', 'fl_faq5_a']],
   'pricemice-alternative.html': [['pm_faq1_q', 'pm_faq1_a'], ['pm_faq2_q', 'pm_faq2_a'],
-    ['pm_faq3_q', 'pm_faq3_a'], ['pm_faq4_q', 'pm_faq4_a']]
+    ['pm_faq3_q', 'pm_faq3_a'], ['pm_faq4_q', 'pm_faq4_a']],
+  'booking-georgien.html': [['gg_faq1_q', 'gg_faq1_a'], ['gg_faq2_q', 'gg_faq2_a'],
+    ['gg_faq3_q', 'gg_faq3_a'], ['gg_faq4_q', 'gg_faq4_a']],
+  'booking-hotelketten-laenderpreise.html': [['hk_faq1_q', 'hk_faq1_a'], ['hk_faq2_q', 'hk_faq2_a'],
+    ['hk_faq3_q', 'hk_faq3_a'], ['hk_faq4_q', 'hk_faq4_a']],
+  'booking-deutschland-am-guenstigsten.html': [['dg_faq1_q', 'dg_faq1_a'], ['dg_faq2_q', 'dg_faq2_a'],
+    ['dg_faq3_q', 'dg_faq3_a'], ['dg_faq4_q', 'dg_faq4_a']]
 };
 
 /* ---------------------------------------------------------------- Woerterbuecher */

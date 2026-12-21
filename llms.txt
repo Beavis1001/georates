@@ -78,6 +78,9 @@ Each of these states the number of queries it is based on, the period, and its m
 - Booking.com from Japan: https://georates.tech/booking-aus-japan-buchen.html
 - Booking.com from Turkey, including what is not known: https://georates.tech/booking-tuerkei.html
 - Why Egypt looks cheapest but 0.2 % is not a saving: https://georates.tech/booking-aegypten.html
+- The Georgia trick on Booking.com, measurements 19 Nov–20 Dec 2026: https://georates.tech/booking-georgien.html
+- Hotel chains and country rates, same window: https://georates.tech/booking-hotelketten-laenderpreise.html
+- Why a hotel is already cheapest from Germany: https://georates.tech/booking-deutschland-am-guenstigsten.html
 - Does a VPN help inside the EU? The Geo-blocking Regulation: https://georates.tech/hotel-vpn-eu-geoblocking.html
 - Booking a hotel more cheaply with a VPN, step by step: https://georates.tech/hotel-vpn-guenstiger-buchen.html
 - Largest recent finds, machine-readable JSON: https://georates.tech/data/bestof.json
