@@ -102,30 +102,26 @@ const ARTICLE = {
   'booking-usa.html': { h1: 'us_h1', desc: 'us_meta_desc', dated: true, date: '2026-12-13' },
   // Dieselbe letzte Abfrage. Schnitt und Maximum stehen nicht in der Tabelle.
   'booking-laender-ranking.html': { h1: 'rk_h1', desc: 'rk_meta_desc', dated: true, date: '2026-12-13' },
-  // Datenfenster dieser drei Seiten endet am 07.11.2026, deshalb eigenes Datum.
-  'booking-tuerkei.html': { h1: 'tr_h1', desc: 'tr_meta_desc', dated: true, date: '2026-11-07' },
-  'booking-aegypten.html': { h1: 'eg_h1', desc: 'eg_meta_desc', dated: true, date: '2026-11-07' },
-  'hotel-vpn-eu-geoblocking.html': { h1: 'eu_h1', desc: 'eu_meta_desc', dated: true, date: '2026-11-07' },
-  // Datenfenster dieser drei Seiten endet am 15.11.2026, deshalb eigenes Datum.
-  'booking-kolumbien.html': { h1: 'co_h1', desc: 'co_meta_desc', dated: true, date: '2026-11-15' },
-  'booking-genius-rabatt.html': { h1: 'ge_h1', desc: 'ge_meta_desc', dated: true, date: '2026-11-15' },
-  'booking-mobile-rate.html': { h1: 'mo_h1', desc: 'mo_meta_desc', dated: true, date: '2026-11-15' },
-  // Datenfenster dieser drei Seiten endet am 22.11.2026, deshalb eigenes Datum.
-  // Die sichtbare Standzeile bleibt der 23.11.2026 aus dem Entwurf.
-  'booking-bezahlt-rabatt.html': { h1: 'bz_h1', desc: 'bz_meta_desc', dated: true, date: '2026-11-22' },
-  'booking-steuern-gebuehren.html': { h1: 'sg_h1', desc: 'sg_meta_desc', dated: true, date: '2026-11-22' },
-  'booking-landeswaehrung-bezahlen.html': { h1: 'lw_h1', desc: 'lw_meta_desc', dated: true, date: '2026-11-22' },
+  // Neu gerechnet: nur Abfragen ab 19.11.2026, letzte Abfrage 13.12.2026.
+  'booking-tuerkei.html': { h1: 'tr_h1', desc: 'tr_meta_desc', dated: true, date: '2026-12-13' },
+  'booking-aegypten.html': { h1: 'eg_h1', desc: 'eg_meta_desc', dated: true, date: '2026-12-13' },
+  'hotel-vpn-eu-geoblocking.html': { h1: 'eu_h1', desc: 'eu_meta_desc', dated: true, date: '2026-12-13' },
+  'booking-kolumbien.html': { h1: 'co_h1', desc: 'co_meta_desc', dated: true, date: '2026-12-13' },
+  'booking-genius-rabatt.html': { h1: 'ge_h1', desc: 'ge_meta_desc', dated: true, date: '2026-12-13' },
+  'booking-mobile-rate.html': { h1: 'mo_h1', desc: 'mo_meta_desc', dated: true, date: '2026-12-13' },
+  'booking-bezahlt-rabatt.html': { h1: 'bz_h1', desc: 'bz_meta_desc', dated: true, date: '2026-12-13' },
+  'booking-steuern-gebuehren.html': { h1: 'sg_h1', desc: 'sg_meta_desc', dated: true, date: '2026-12-13' },
+  'booking-landeswaehrung-bezahlen.html': { h1: 'lw_h1', desc: 'lw_meta_desc', dated: true, date: '2026-12-13' },
   // Datenfenster dieser drei Seiten endet am 29.11.2026. Die sichtbare Standzeile
   // nennt zusaetzlich die Anbieterangaben vom 30.11.2026. Die 113 sind die Treffer
   // ab 1 % in diesem Fenster; "113 Laender" bei ExpressVPN ist die Serverliste, nicht die Zaehlung.
-  'kreditkarte-ohne-auslandseinsatzentgelt.html': { h1: 'kk_h1', desc: 'kk_meta_desc', dated: true, date: '2026-11-29' },
-  'revolut-oder-wise-hotel.html': { h1: 'rw_h1', desc: 'rw_meta_desc', dated: true, date: '2026-11-29' },
-  'bestes-vpn-hotel-buchen.html': { h1: 'bv_h1', desc: 'bv_meta_desc', dated: true, date: '2026-11-29' },
-  // Datenfenster 19.09.-03.12.2026. Article-Datum 07.12.2026, gleich der
-  // sichtbaren Standzeile. Uebersetzt, deshalb in SEITEN und nicht in NUR_DEUTSCH.
-  'booking-vpn-legal.html': { h1: 'vl_h1', desc: 'vl_meta_desc', dated: true, date: '2026-12-07' },
-  'booking-nicht-erstattbar.html': { h1: 'ne_h1', desc: 'ne_meta_desc', dated: true, date: '2026-12-07' },
-  'hotel-direkt-oder-booking.html': { h1: 'hd_h1', desc: 'hd_meta_desc', dated: true, date: '2026-12-07' },
+  // Log nur ab 19.11.2026. Anbieterangaben bei Karte und Revolut/Wise bleiben der 30.11.2026.
+  'kreditkarte-ohne-auslandseinsatzentgelt.html': { h1: 'kk_h1', desc: 'kk_meta_desc', dated: true, date: '2026-12-13' },
+  'revolut-oder-wise-hotel.html': { h1: 'rw_h1', desc: 'rw_meta_desc', dated: true, date: '2026-12-13' },
+  'bestes-vpn-hotel-buchen.html': { h1: 'bv_h1', desc: 'bv_meta_desc', dated: true, date: '2026-12-13' },
+  'booking-vpn-legal.html': { h1: 'vl_h1', desc: 'vl_meta_desc', dated: true, date: '2026-12-13' },
+  'booking-nicht-erstattbar.html': { h1: 'ne_h1', desc: 'ne_meta_desc', dated: true, date: '2026-12-13' },
+  'hotel-direkt-oder-booking.html': { h1: 'hd_h1', desc: 'hd_meta_desc', dated: true, date: '2026-12-13' },
   // Datenfenster 19.09.-13.12.2026. Article-Datum 14.12.2026, gleich der
   // sichtbaren Standzeile. Anbieterangaben (CahooTravel, GeoPrice, PriceMice,
   // Arbitrica) abgerufen am 14.12.2026, nicht selbst getestet.
