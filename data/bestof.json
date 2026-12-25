@@ -1,19 +1,8 @@
 {
   "hinweis": "Erzeugt von tools/fetch-bestof.js - nicht von Hand aendern.",
-  "stand": "2026-12-24",
+  "stand": "2026-12-25",
   "suchenGesamt": 365,
   "eintraege": [
-    {
-      "hotel": "ADEA Lifestyle Suites Fieberbrunn",
-      "hotelLand": "AT",
-      "land": "US",
-      "baseline": "DE",
-      "pct": 17.1,
-      "euro": 1222.29,
-      "basisEuro": 7158.9,
-      "datum": "2026-11-09",
-      "resultId": "uzJVZAI9Gw3W"
-    },
     {
       "hotel": "Centara Reserve Samui",
       "hotelLand": "TH",
@@ -90,6 +79,17 @@
       "basisEuro": 295.71,
       "datum": "2026-12-15",
       "resultId": "IoNQPGxCB24M"
+    },
+    {
+      "hotel": "MIMARU Osaka Shinsaibashi East",
+      "hotelLand": "JP",
+      "land": "US",
+      "baseline": "TW",
+      "pct": 9.2,
+      "euro": 208.62,
+      "basisEuro": 2270.87,
+      "datum": "2026-12-20",
+      "resultId": "-1eyK2dIN2Ws"
     }
   ]
 }
