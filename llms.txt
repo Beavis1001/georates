@@ -81,6 +81,9 @@ Each of these states the number of queries it is based on, the period, and its m
 - The Georgia trick on Booking.com, measurements 19 Nov–20 Dec 2026: https://georates.tech/booking-georgien.html
 - Hotel chains and country rates, same window: https://georates.tech/booking-hotelketten-laenderpreise.html
 - Why a hotel is already cheapest from Germany: https://georates.tech/booking-deutschland-am-guenstigsten.html
+- Country-rate report Q4 2026, cleaned window 19 Nov–27 Dec 2026, 48 computable checks (provisional Q4 through 27 Dec): https://georates.tech/laenderpreis-report-q4-2026.html
+- Thailand hotels on Booking.com, 4 checks / 2 hotels / 2 computable in the same window: https://georates.tech/booking-thailand-guenstiger.html
+- Turkish Riviera hotels as a destination, one double-checked all-inclusive hotel on 27 Dec 2026: https://georates.tech/booking-tuerkische-riviera-guenstiger.html
 - Does a VPN help inside the EU? The Geo-blocking Regulation: https://georates.tech/hotel-vpn-eu-geoblocking.html
 - Booking a hotel more cheaply with a VPN, step by step: https://georates.tech/hotel-vpn-guenstiger-buchen.html
 - Largest recent finds, machine-readable JSON: https://georates.tech/data/bestof.json

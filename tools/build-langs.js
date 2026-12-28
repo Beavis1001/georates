@@ -40,7 +40,7 @@ const SPRACHEN = ['de', 'en', 'es', 'fr', 'it', 'nl'];
 
 // Seiten, die es in allen Sprachen gibt. Die SEO-Ratgeber gehoeren hierher,
 // seit die Texte in en/es/fr/it/nl wirklich uebersetzt sind (nicht nur kopiertes Deutsch).
-const GUIDE_DE = ['fluege-mit-vpn-guenstiger-buchen.html', 'booking-laenderpreise.html', 'hotel-vpn-guenstiger-buchen.html', 'booking-aus-japan-buchen.html', 'booking-indien.html', 'booking-usa.html', 'booking-laender-ranking.html', 'booking-tuerkei.html', 'booking-aegypten.html', 'hotel-vpn-eu-geoblocking.html', 'booking-kolumbien.html', 'booking-genius-rabatt.html', 'booking-mobile-rate.html', 'booking-bezahlt-rabatt.html', 'booking-steuern-gebuehren.html', 'booking-landeswaehrung-bezahlen.html', 'kreditkarte-ohne-auslandseinsatzentgelt.html', 'revolut-oder-wise-hotel.html', 'bestes-vpn-hotel-buchen.html', 'booking-vpn-legal.html', 'booking-nicht-erstattbar.html', 'hotel-direkt-oder-booking.html', 'cahootravel-alternative.html', 'geoprice-alternative.html', 'booking-preisvergleich-tools.html', 'pricemice-alternative.html', 'booking-georgien.html', 'booking-hotelketten-laenderpreise.html', 'booking-deutschland-am-guenstigsten.html'];
+const GUIDE_DE = ['fluege-mit-vpn-guenstiger-buchen.html', 'booking-laenderpreise.html', 'hotel-vpn-guenstiger-buchen.html', 'booking-aus-japan-buchen.html', 'booking-indien.html', 'booking-usa.html', 'booking-laender-ranking.html', 'booking-tuerkei.html', 'booking-aegypten.html', 'hotel-vpn-eu-geoblocking.html', 'booking-kolumbien.html', 'booking-genius-rabatt.html', 'booking-mobile-rate.html', 'booking-bezahlt-rabatt.html', 'booking-steuern-gebuehren.html', 'booking-landeswaehrung-bezahlen.html', 'kreditkarte-ohne-auslandseinsatzentgelt.html', 'revolut-oder-wise-hotel.html', 'bestes-vpn-hotel-buchen.html', 'booking-vpn-legal.html', 'booking-nicht-erstattbar.html', 'hotel-direkt-oder-booking.html', 'cahootravel-alternative.html', 'geoprice-alternative.html', 'booking-preisvergleich-tools.html', 'pricemice-alternative.html', 'booking-georgien.html', 'booking-hotelketten-laenderpreise.html', 'booking-deutschland-am-guenstigsten.html', 'laenderpreis-report-q4-2026.html', 'booking-thailand-guenstiger.html', 'booking-tuerkische-riviera-guenstiger.html'];
 const SEITEN = ['index.html', 'budget.html', 'gruppenkosten.html', 'packliste.html', 'ratgeber.html'].concat(GUIDE_DE);
 
 // Seiten, die es nur auf Deutsch als Adresse gibt (Rechtstexte).
@@ -87,7 +87,12 @@ const META = {
   // Datenfenster 19.11.-20.12.2026, 40 berechenbare Abfragen. Article-Datum 21.12.2026.
   'booking-georgien.html': { desc: 'gg_meta_desc', ogTitle: 'gg_h1', ogDesc: 'gg_meta_desc' },
   'booking-hotelketten-laenderpreise.html': { desc: 'hk_meta_desc', ogTitle: 'hk_h1', ogDesc: 'hk_meta_desc' },
-  'booking-deutschland-am-guenstigsten.html': { desc: 'dg_meta_desc', ogTitle: 'dg_h1', ogDesc: 'dg_meta_desc' }
+  'booking-deutschland-am-guenstigsten.html': { desc: 'dg_meta_desc', ogTitle: 'dg_h1', ogDesc: 'dg_meta_desc' },
+  // Datenfenster 19.11.-27.12.2026, 48 berechenbare Abfragen. Article-Datum 28.12.2026.
+  // Q4-Report vorlaeufig bis 27.12.; Thailand n=2 berechenbar, Tuerkische Riviera n=1 doppelt.
+  'laenderpreis-report-q4-2026.html': { desc: 'qr_meta_desc', ogTitle: 'qr_h1', ogDesc: 'qr_meta_desc' },
+  'booking-thailand-guenstiger.html': { desc: 'th_meta_desc', ogTitle: 'th_h1', ogDesc: 'th_meta_desc' },
+  'booking-tuerkische-riviera-guenstiger.html': { desc: 'rv_meta_desc', ogTitle: 'rv_h1', ogDesc: 'rv_meta_desc' }
 };
 
 // FAQ je Seite, in der Reihenfolge auf der Seite. Article-Headline und -Beschreibung
@@ -136,7 +141,11 @@ const ARTICLE = {
   // der sichtbaren Standzeile 21.12.2026. Einzeltreffer ohne Median.
   'booking-georgien.html': { h1: 'gg_h1', desc: 'gg_meta_desc', dated: true, date: '2026-12-21' },
   'booking-hotelketten-laenderpreise.html': { h1: 'hk_h1', desc: 'hk_meta_desc', dated: true, date: '2026-12-21' },
-  'booking-deutschland-am-guenstigsten.html': { h1: 'dg_h1', desc: 'dg_meta_desc', dated: true, date: '2026-12-21' }
+  'booking-deutschland-am-guenstigsten.html': { h1: 'dg_h1', desc: 'dg_meta_desc', dated: true, date: '2026-12-21' },
+  // Datenfenster 19.11.-27.12.2026. Article-Datum gleich der sichtbaren Standzeile 28.12.2026.
+  'laenderpreis-report-q4-2026.html': { h1: 'qr_h1', desc: 'qr_meta_desc', dated: true, date: '2026-12-28' },
+  'booking-thailand-guenstiger.html': { h1: 'th_h1', desc: 'th_meta_desc', dated: true, date: '2026-12-28' },
+  'booking-tuerkische-riviera-guenstiger.html': { h1: 'rv_h1', desc: 'rv_meta_desc', dated: true, date: '2026-12-28' }
 };
 
 const FAQ_PAARE = {
@@ -202,7 +211,13 @@ const FAQ_PAARE = {
   'booking-hotelketten-laenderpreise.html': [['hk_faq1_q', 'hk_faq1_a'], ['hk_faq2_q', 'hk_faq2_a'],
     ['hk_faq3_q', 'hk_faq3_a'], ['hk_faq4_q', 'hk_faq4_a']],
   'booking-deutschland-am-guenstigsten.html': [['dg_faq1_q', 'dg_faq1_a'], ['dg_faq2_q', 'dg_faq2_a'],
-    ['dg_faq3_q', 'dg_faq3_a'], ['dg_faq4_q', 'dg_faq4_a']]
+    ['dg_faq3_q', 'dg_faq3_a'], ['dg_faq4_q', 'dg_faq4_a']],
+  'laenderpreis-report-q4-2026.html': [['qr_faq1_q', 'qr_faq1_a'], ['qr_faq2_q', 'qr_faq2_a'],
+    ['qr_faq3_q', 'qr_faq3_a'], ['qr_faq4_q', 'qr_faq4_a']],
+  'booking-thailand-guenstiger.html': [['th_faq1_q', 'th_faq1_a'], ['th_faq2_q', 'th_faq2_a'],
+    ['th_faq3_q', 'th_faq3_a'], ['th_faq4_q', 'th_faq4_a']],
+  'booking-tuerkische-riviera-guenstiger.html': [['rv_faq1_q', 'rv_faq1_a'], ['rv_faq2_q', 'rv_faq2_a'],
+    ['rv_faq3_q', 'rv_faq3_a'], ['rv_faq4_q', 'rv_faq4_a']]
 };
 
 /* ---------------------------------------------------------------- Woerterbuecher */
