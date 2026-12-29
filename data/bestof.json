@@ -1,8 +1,19 @@
 {
   "hinweis": "Erzeugt von tools/fetch-bestof.js - nicht von Hand aendern.",
-  "stand": "2026-12-28",
-  "suchenGesamt": 368,
+  "stand": "2026-12-29",
+  "suchenGesamt": 370,
   "eintraege": [
+    {
+      "hotel": "Séjours & Affaires Paris Bagneux",
+      "hotelLand": "FR",
+      "land": "US",
+      "baseline": "ES",
+      "pct": 20.4,
+      "euro": 149.79,
+      "basisEuro": 736,
+      "datum": "2026-12-29",
+      "resultId": "fskA-WS79jFf"
+    },
     {
       "hotel": "Centara Reserve Samui",
       "hotelLand": "TH",
@@ -79,17 +90,6 @@
       "basisEuro": 295.71,
       "datum": "2026-12-15",
       "resultId": "IoNQPGxCB24M"
-    },
-    {
-      "hotel": "MIMARU Osaka Shinsaibashi East",
-      "hotelLand": "JP",
-      "land": "US",
-      "baseline": "TW",
-      "pct": 9.2,
-      "euro": 208.62,
-      "basisEuro": 2270.87,
-      "datum": "2026-12-20",
-      "resultId": "-1eyK2dIN2Ws"
     }
   ]
 }
