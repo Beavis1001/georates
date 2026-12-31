@@ -1,7 +1,7 @@
 {
   "hinweis": "Erzeugt von tools/fetch-bestof.js - nicht von Hand aendern.",
-  "stand": "2026-12-30",
-  "suchenGesamt": 370,
+  "stand": "2026-12-31",
+  "suchenGesamt": 377,
   "eintraege": [
     {
       "hotel": "Séjours & Affaires Paris Bagneux",
@@ -13,6 +13,17 @@
       "basisEuro": 736,
       "datum": "2026-12-29",
       "resultId": "fskA-WS79jFf"
+    },
+    {
+      "hotel": "Hotel Villa d'Amato",
+      "hotelLand": "IT",
+      "land": "US",
+      "baseline": "ES",
+      "pct": 13.4,
+      "euro": 25.39,
+      "basisEuro": 189,
+      "datum": "2026-12-31",
+      "resultId": "pkh-p_sMnlCA"
     },
     {
       "hotel": "Centara Reserve Samui",
@@ -70,26 +81,15 @@
       "resultId": "tNgSTacaG2Qg"
     },
     {
-      "hotel": "Mooshaus Winterresort",
-      "hotelLand": "AT",
-      "land": "IN",
+      "hotel": "Barut Hemera - Ultra All Inclusive",
+      "hotelLand": "TR",
+      "land": "US",
       "baseline": "DE",
-      "pct": 10.8,
-      "euro": 288.14,
-      "basisEuro": 2674.83,
-      "datum": "2026-11-15",
-      "resultId": "hLAIDqGNtsr_"
-    },
-    {
-      "hotel": "Sun Outdoors Arches Gateway",
-      "hotelLand": "US",
-      "land": "LK",
-      "baseline": "DE",
-      "pct": 9.7,
-      "euro": 28.56,
-      "basisEuro": 295.71,
-      "datum": "2026-12-15",
-      "resultId": "IoNQPGxCB24M"
+      "pct": 10.6,
+      "euro": 249.33,
+      "basisEuro": 2354.09,
+      "datum": "2026-12-30",
+      "resultId": "yuNZlPnTfZIR"
     }
   ]
 }
